@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>12499_กนกวรรณ</title>
+
+    <style>
+
+        /* GENERAL */
+{
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff7fa;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 8%;
+            background-color: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        nav h2 {
+            color: #d96b9a;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d96b9a;
+        }
+
+        /* HOME */
+        .home {
+            text-align: center;
+            padding: 90px 20px;
+            background-color: #ffe4ef;
+        }
+
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+    border: 5px solid #f4bfd4;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+        .home h1 {
+            color: #c65383;
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        .home h2 {
+            color: #d96b9a;
+            font-weight: normal;
+        }
+
+        button {
+            background-color: #d96b9a;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #bd4f7e;
+            transform: scale(1.05);
+        }
+
+        /* SECTION */
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        section h2 {
+            color: #c65383;
+            font-size: 27px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* ABOUT */
+        .about-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+
+    max: width 400px; px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+        /* SKILLS */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        /* CONTACT */
+        .contact-box {
+            background-color: #ffe4ef;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+/* EDUCATION */
+
+
+.education-container {
+    max-width: 700px;
+    margin: auto;
+    border-left: 3px solid #f2b8d0;
+    padding-left: 25px;
+}
+
+
+.education-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    position: relative;
+    transition: 0.3s;
+}
+
+.education-card::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #d96b9a;
+    border-radius: 50%;
+    left: -35px;
+    top: 25px;
+}
+
+.education-card:hover {
+    transform: translateX(5px);
+}
+
+.education-card h3 {
+    color: #c65383;
+    margin-top: 0;
+}
+
+.education-card p {
+    color: #555;
+}
+
+.education-card span {
+    color: #d96b9a;
+    font-size: 14px;
+}
+
+        /* FOOTER */
+        footer {
+            background-color: #f9d5e4;
+            text-align: center;
+            padding: 20px;
+            color: #a63e6c;
+        }
+    
+        /* MOBILE */
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+
+            .home h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 35px 18px;
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <h2>My Profile ♡</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <div class="home" id="home">
+
+        <div class="profile">
+    <img src="img/pt.jpeg" alt="My Profile">
+</div>
+
+        <h1>Hello, I'm Kanokwan!</h1>
+
+        <h2>Data Science Student</h2>
+
+        <p>
+            Welcome to my personal Profile.
+        </p>
+
+        <button onclick="showMessage()">
+            Explore More
+        </button>
+
+
+    </div>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+
+        <h2>About Me</h2>
+
+
+        <div class="about-box">
+
+
+            <p>
+                Hello! My name is Kanokwan Naluan.
+                you can call me "Padthai" 
+    
+            </p>
+            <p>
+                
+                I am a King Mongkut's University Of Technology North Bangkok student 
+                studying at Major of statistical And Data Science Analysis.
+            </p>
+
+
+            <p>
+                I am interested in programming,
+                technology and data analysis.
+                I enjoy learning new skills and improving myself.
+            </p>
+
+
+
+        </div>
+
+
+    </section>
+<!-- EDUCATION -->
+<section id="education">
+
+
+    <h2>My Education ♡</h2>
+
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h3>Primary School</h3>
+            <p>Anuban Phibunmangsahan Vipak Vittayakorn School</p>
+            <span>Year: 2010 - 2016</span>
+        </div>
+
+        <div class="education-card">
+            <h3>High School</h3>
+            <p>Benchama Maharat School</p>
+            <span>Year: 2017 - 2022</span>
+        </div>
+
+        <div class="education-card">
+            <h3>University</h3>
+            <p>
+                King Mongkut’s University of
+                Technology North Bangkok
+            </p>
+            <p>Major: Statistical and Data Science Analysis</p>
+            <span>Currently studying</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+
+        <h2>Contact Me</h2>
+
+
+        <div class="contact-box">
+
+
+            <p>Thank you for visiting my website! ♡</p>
+
+
+            <p>Email: S6804053612499@email.kmutnb.ac.th</p>
+
+
+            <p>Feel free to contact me.</p>
+
+
+            <button onclick="showContact()">
+                Say Hello
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+
+        <p>© 2026 Kanokwan | My Portfolio ♡</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+
+        function showMessage() {
+
+
+            alert("Welcome to my Portfolio! ♡");
+
+        }
+
+
+        function showContact() {
+
+            alert("Thank you for visiting my website! Have a nice day ♡");
+
+        }
+
+
+    </script>
+
+
+</body>
+
+
+
+
+</html>
